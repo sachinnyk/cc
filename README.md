@@ -5,6 +5,7 @@ Summaries of articles and threads, written so that people and coding agents can 
 | Notes | Author | Published | Topic |
 | --- | --- | --- | --- |
 | [boris.md](boris.md) | Boris Cherny | 2026-12-23 | How the creator of Claude Code uses it day to day |
+| [addy.md](addy.md) | Addy Osmani | 2026-12-15 | Building an app with Claude Code: testing, delegation, unattended runs |
 
 ## For agents
 
