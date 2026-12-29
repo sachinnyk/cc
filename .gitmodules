@@ -1,0 +1,3 @@
+[submodule "theo-prompts"]
+	path = theo-prompts
+	url = https://github.com/tcballard/theo.md.git
